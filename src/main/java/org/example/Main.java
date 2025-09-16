@@ -6,7 +6,7 @@ public class Main {
     }
 
     private static String b() {
-        return "world!";
+        return "narhabe!";
     }
 
     public static String  a() {return "hello! ";}
